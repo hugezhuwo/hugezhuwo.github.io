@@ -140,6 +140,7 @@
       <div class="brand">Leyu Zhou / 周乐与</div>
       <nav class="nav-links" id="navLinks">
         <a href="#about">About</a>
+        <a href="#honors">Honors &amp; Funding</a>
         <a href="#research">Research</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -152,20 +153,20 @@
         <img
           class="avatar-img"
           src="./myphoto.jpg"
-          alt="周乐的照片"
+          alt="周乐与（Leyu Zhou）"
         />
 
         <div>
           <h1>周乐与 <span style="font-weight:600;color:var(--muted);font-size:0.7em;">(Leyu Zhou)</span></h1>
           <p class="subtitle">
-            Undergraduate Student, School of Intelligence Science and Technology<br />
-            University of Science and Technology Beijing (USTB) · 北京科技大学智能学院<br />
-            <span style="font-size: 13px; color: var(--muted);">2023.09 – Present</span>
+            北京科技大学人工智能专业本科生（2023 年 9 月起）<br />
+            <span lang="en">Undergraduate in Artificial Intelligence, University of Science and Technology Beijing (since September 2023)</span>
           </p>
-          <p class="intro">
-            I'm currently focused on EEG and biosignal-related tasks.<br />
-            我目前主要关注 EEG 和生物信号相关任务。
+          <p class="subtitle">
+            将于 2027 年 9 月赴清华大学生物医学工程学院攻读博士学位（直博）<br />
+            <span lang="en">Incoming PhD student in Biomedical Engineering at Tsinghua University, starting September 2027</span>
           </p>
+          <p class="intro">研究兴趣 / <span lang="en">Research interest</span> · <strong>EEG</strong></p>
           <div class="quick-links">
             <a class="btn primary" href="mailto:3311877253@qq.com">Email</a>
             <a class="btn" href="https://github.com/hugezhuwo" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -176,18 +177,26 @@
     </section>
 
     <section id="about">
-      <h2 class="section-title">About</h2>
+      <h2 class="section-title">关于我 / About</h2>
       <div class="card">
         <p style="margin-top:0;">
-          I am an undergraduate student in Artificial Intelligence at USTB. My research interests center on
-          EEG and physiological signal modeling, especially super-resolution / reconstruction under sparse-channel settings,
-          robust representation learning, and reliability-aware training objectives for emotion classification.
+          我是周乐与，目前在北京科技大学攻读人工智能专业本科。2027 年 9 月，我将进入清华大学生物医学工程学院直博，师从<a href="https://bme.tsinghua.edu.cn/info/1118/1691.htm">陈成刚老师</a>。我的研究兴趣是 EEG。
         </p>
-        <p style="margin-bottom:0;">
-          I am also interested in structured reasoning for embodied intelligence and Vision-Language-Action systems.
-          My recent work includes projects on diffusion-based EEG super-resolution, autoregressive channel decomposition,
-          and trial-consistent learning for EEG emotion recognition.
+        <p lang="en" style="margin-bottom:0;">
+          I’m Leyu Zhou, an undergraduate studying artificial intelligence at the University of Science and Technology Beijing.
+          In September 2027, I will begin a PhD in biomedical engineering at Tsinghua University under the supervision of <a href="https://bme.tsinghua.edu.cn/info/1118/1691.htm">Prof. Chenggang Chen</a>. My research focuses on EEG.
         </p>
+      </div>
+    </section>
+
+    <section id="honors">
+      <h2 class="section-title">荣誉与资助 / Honors &amp; Funding</h2>
+      <div class="card">
+        <ul class="list-compact">
+          <li>北京市自然科学基金本科生“启研”计划 · <span lang="en">Beijing Natural Science Foundation “Qiyan” Undergraduate Research Program</span></li>
+          <li>国家奖学金 · <span lang="en">National Scholarship</span></li>
+          <li>北京市三好学生 · <span lang="en">Beijing Municipal Outstanding Student</span></li>
+        </ul>
       </div>
     </section>
 
@@ -228,17 +237,23 @@
       </div>
 
       <div class="card">
-        <div class="project-title">TrialCons: Trial-Consistent Learning for EEG Emotion Classification</div>
-        <div class="project-meta">EEG emotion recognition · reliability · consistency constraints</div>
+        <div class="project-title">Trial-Consistent Learning Improves Reliability in EEG Emotion Classification</div>
+        <div class="project-meta"><strong>Leyu Zhou</strong>, Hongjun Liu, Kuanjian Tang, Jingyi Hou, and Chao Yao<br />
+          <cite>Proceedings of the Annual Meeting of the Cognitive Science Society</cite>, vol. 48 (CogSci 2026)
+        </div>
         <div class="tags">
+          <span class="tag">TrialCons</span>
           <span class="tag">EEG Emotion</span>
           <span class="tag">Reliability</span>
           <span class="tag">Consistency</span>
         </div>
         <ul>
           <li>Introducing trial-level consistency constraints for window-level predictions.</li>
-          <li>Improving intra-trial consistency and cross-session generalization stability.</li>
+          <li>Improving intra-trial consistency and cross-session classification accuracy on SEED and SEED-IV.</li>
         </ul>
+        <div style="margin-top: 10px;">
+          <a class="btn" href="https://escholarship.org/uc/item/2vp5d2tv">Paper on eScholarship</a>
+        </div>
       </div>
 
       <div class="card">
@@ -272,7 +287,7 @@
 
     <footer>
       <div>
-        Last updated: <span id="lastUpdated">2026-02</span> ·
+        Last updated: <span id="lastUpdated">2026-12</span> ·
         Built with a simple static HTML page
       </div>
     </footer>
